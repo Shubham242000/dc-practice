@@ -1,10 +1,18 @@
 <template>
-    <button class="btn">here is my button</button>
+    <button class="btn" :style="{background: props.background}">
+        here is my button
+    </button>
 </template>
 
-<style>
+<style scoped>
     .btn {
         background: aqua;
         color: black;
     }
 </style>
+
+<script setup lang="ts">
+const props = defineProps<{
+    background?: string;
+}>()
+</script>

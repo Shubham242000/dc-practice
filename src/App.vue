@@ -3,5 +3,5 @@ import Button from '@shubham242000/dc-practice-ui';
 </script>
 
 <template>
-  <Button />
+  <Button background="pink"/>
 </template>
