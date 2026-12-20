@@ -1,0 +1,24 @@
+{
+  "name": "dc-practice",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/tsconfig": "^0.9.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.3",
+    "vue": "^3.5.47",
+    "vue-tsc": "^3.4.1"
+  },
+  "dependencies": {
+    "@shubham242000/dc-practice-ui": "workspace:*"
+  }
+}

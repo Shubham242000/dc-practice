@@ -1,0 +1,4 @@
+packages:
+ - 'libs/*'
+minimumReleaseAgeExclude:
+ - '@vue/compiler-ssr@3.5.48'
