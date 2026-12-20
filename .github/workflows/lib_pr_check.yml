@@ -1,6 +1,6 @@
-name : Lib PR Check
+name: Lib PR Check
 
-on: 
+on:
   pull_request:
     branches:
       - develop
@@ -8,6 +8,23 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    steps: 
-      - name: Say hello
-        run: echo "Hello from the Robot"
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12
+
+      - name: Install Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build the library
+        run: pnpm --filter @shubham242000/dc-practice-ui build
