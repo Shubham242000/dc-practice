@@ -1,5 +1,5 @@
 ---
-"@shubham242000/dc-practice-ui": major
+"@shubham242000/dc-practice-ui": patch
 ---
 
-this is my first major change
+this is my first patch change
