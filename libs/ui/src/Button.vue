@@ -1,6 +1,6 @@
 <template>
     <button class="btn" :style="{background: props.background}">
-        here is my button
+        here is my button -- text change
     </button>
 </template>
 
