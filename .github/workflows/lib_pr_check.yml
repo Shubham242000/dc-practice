@@ -4,13 +4,15 @@ on:
   pull_request:
     branches:
       - develop
-
+      
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - name: Get the code
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Install pnpm
         uses: pnpm/action-setup@v6
@@ -28,3 +30,6 @@ jobs:
 
       - name: Build the library
         run: pnpm --filter @shubham242000/dc-practice-ui build
+
+      - name: Check for a changeset
+        run: pnpm changeset status --since=origin/${{ github.base_ref }}
